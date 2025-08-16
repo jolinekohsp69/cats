@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cats — A Simple Page</title>
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Cats</div>
+      <nav aria-label="Primary">
+        <a href="#breeds">Breeds</a>
+        <a href="#care">Care</a>
+        <a href="#adopt">Adopt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>A short guide to cats</h1>
+        <div class="cta">
+          <a class="btn primary" href="#breeds">See breeds</a>
+          <a class="btn" href="#care">Care basics</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="breeds">
+      <div class="container">
+        <h2>Common breeds</h2>
+        <div class="grid">
+          <article class="card span-4">
+            <h3 class="title">Persian</h3>
+            <p class="desc">Quiet and gentle. Needs daily coat brushing.</p>
+          </article>
+          <article class="card span-4">
+            <h3 class="title">Siamese</h3>
+            <p class="desc">Social and talkative. Enjoys human company.</p>
+          </article>
+          <article class="card span-4">
+            <h3 class="title">Maine Coon</h3>
+            <p class="desc">Large, friendly, and playful. Suits families.</p>
+          </article>
+          <article class="card span-6">
+            <h3 class="title">Bengal</h3>
+            <p class="desc">Active and curious. Needs regular play time.</p>
+          </article>
+          <article class="card span-6">
+            <h3 class="title">British Shorthair</h3>
+            <p class="desc">Calm and sturdy. Low-maintenance coat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="care">
+      <div class="container">
+        <h2>Care basics</h2>
+        <div class="grid">
+          <article class="card span-6">
+            <h3 class="title">Daily needs</h3>
+            <ul class="desc">
+              <li>Clean water and a balanced diet.</li>
+              <li>Play sessions (10–15 minutes) for exercise.</li>
+              <li>Clean litter box; scoop once or twice a day.</li>
+            </ul>
+          </article>
+          <article class="card span-6">
+            <h3 class="title">Health & grooming</h3>
+            <ul class="desc">
+              <li>Annual vet checks and vaccinations.</li>
+              <li>Regular brushing (more for long-hair breeds).</li>
+              <li>Provide a scratching post to protect furniture.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="adopt">
+      <div class="container">
+        <h2>Adoption</h2>
+        <p class="sub">Send a note. A shelter or foster can guide the next steps.</p>
+        <form onsubmit="handleSubmit(event)">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" required />
+          </div>
+          <div>
+            <label for="msg">Your note</label>
+            <textarea id="msg" name="message" rows="4" placeholder="Tell us a bit about your home and schedule" required></textarea>
+          </div>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>© <span id="year"></span> Cats. Joline Koh</small>
+    </div>
+  </footer>
+
+  <!-- External JS -->
+  <script src="index.js"></script>
+</body>
+</html>
